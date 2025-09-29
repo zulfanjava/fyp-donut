@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cold Brew Coffee Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f5f0;
+            color: #5c3d2e;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(to right, #5c3d2e, #8b5a3c);
+            color: #f8f5f0;
+            text-align: center;
+            padding: 2rem 1rem;
+            box-shadow: 0 4px 12px rgba(92, 61, 46, 0.2);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+        
+        .tagline {
+            font-style: italic;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+        
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .recipe-card {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 15px rgba(92, 61, 46, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .recipe-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(92, 61, 46, 0.15);
+        }
+        
+        .recipe-image {
+            width: 100%;
+            height: 200px;
+            background-color: #e6d5c3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8b5a3c;
+            font-weight: bold;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .recipe-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .recipe-content {
+            padding: 1.5rem;
+        }
+        
+        .recipe-title {
+            color: #5c3d2e;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #e6d5c3;
+            padding-bottom: 0.5rem;
+        }
+        
+        .recipe-ingredients {
+            list-style-type: none;
+        }
+        
+        .recipe-ingredients li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .recipe-ingredients li::before {
+            content: "•";
+            color: #8b5a3c;
+            position: absolute;
+            left: 0;
+        }
+        
+        .recipe-footer {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid #e6d5c3;
+            font-size: 0.9rem;
+            color: #8b5a3c;
+            text-align: right;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #5c3d2e;
+            color: #f8f5f0;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cold Brew Coffee Menu</h1>
+        <p class="tagline">Refreshing cold brew creations to delight your senses</p>
+    </header>
+    
+    <div class="container">
+        <div class="menu-grid">
+            <!-- Honey Lemonade Cold Brew -->
+            <div class="recipe-card">
+                <div class="recipe-image">
+                    <img src="donut1.jpg" alt="Honey Lemonade Cold Brew">
+                </div>
+                <div class="recipe-content">
+                    <h2 class="recipe-title">Honey Lemonade Cold Brew</h2>
+                    <ul class="recipe-ingredients">
+                        <li>1 tsp Honey</li>
+                        <li>4 oz (120ml) Lemonade</li>
+                        <li>2 oz (60ml) Cold Brew</li>
+                        <li>1 Slice of Lemon</li>
+                    </ul>
+                    <div class="recipe-footer">
+                        @BaristainPajamas
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Vanilla Rose Cold Brew -->
+            <div class="recipe-card">
+                <div class="recipe-image">
+                    <img src="donut2.jpg" alt="Vanilla Rose Cold Brew">
+                </div>
+                <div class="recipe-content">
+                    <h2 class="recipe-title">Vanilla Rose Cold Brew With Vanilla Cold Foam</h2>
+                    <ul class="recipe-ingredients">
+                        <li>2/3 oz (20g) Vanilla Sauce</li>
+                        <li>1/3 oz (20g) Rose Water</li>
+                        <li>4 oz (120ml) Cold Brew</li>
+                        <li>Vanilla Cold Foam (2 tsp Whipping Cream + 1 tsp Milk + 1 oz (30g) Vanilla Syrup)</li>
+                        <li>Dried Roses</li>
+                    </ul>
+                    <div class="recipe-footer">
+                        ©BaristainPajamas
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mocha Cold Brew -->
+            <div class="recipe-card">
+                <div class="recipe-image">
+                    <img src="donut3.jpg" alt="Mocha Cold Brew">
+                </div>
+                <div class="recipe-content">
+                    <h2 class="recipe-title">Mocha Cold Brew Cold Foam</h2>
+                    <ul class="recipe-ingredients">
+                        <li>1 oz (30g) Chocolate Sauce</li>
+                        <li>4 oz (120ml) Cold Brew</li>
+                        <li>Chocolate Cold Foam (2 tsp Whipping Cream + 1 tsp Milk + 1 oz (30g) Chocolate Syrup)</li>
+                        <li>Cacao Powder</li>
+                    </ul>
+                    <div class="recipe-footer">
+                        ©BaristainPajamas
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Orange Zest Tonic Cold Brew -->
+            <div class="recipe-card">
+                <div class="recipe-image">
+                    <img src="donut4.jpg" alt="Orange Zest Tonic Cold Brew">
+                </div>
+                <div class="recipe-content">
+                    <h2 class="recipe-title">Orange Zest Tonic Cold Brew</h2>
+                    <ul class="recipe-ingredients">
+                        <li>1 oz (30g) Orange Zest Syrup (or 2 oz (60g) of Orange Juice)</li>
+                        <li>3 oz (90ml) Tonic Water</li>
+                        <li>2 oz (60ml) Cold Brew</li>
+                        <li>1 Small Orange Slice</li>
+                    </ul>
+                    <div class="recipe-footer">
+                        @BaristainPajamas
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Cold Brew Coffee Menu &copy; 2023 | All recipes by BaristainPajamas</p>
+    </footer>
+</body>
+</html>
